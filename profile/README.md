@@ -6,8 +6,13 @@
 
 <p align="center">
   llmarifa builds and runs the software behind everyday operations: Odoo ERP, AI automation,
-  APIs, web platforms, and go-to-market work. One team of specialists, one accountable partner,
+  APIs, web platforms, and marketing. One team of specialists, one accountable partner,
   instead of a stack of agencies.
+</p>
+
+<p align="center">
+  Based in Algeria, working with companies across the Middle East and North Africa, including
+  Al Junaid Group, Charismatic Dental Lab, Marzouki Engineering, ORZA and SCH Perfumes.
 </p>
 
 <p align="center">
@@ -21,7 +26,7 @@
 
 ## What we do
 
-| Area | What that means in practice |
+| Area | In practice |
 | --- | --- |
 | **ERP & Odoo** | Odoo 18–20 implementations, custom addons, migrations, WhatsApp and messaging integrations, and mobile access to the records your teams use every day. |
 | **AI & automation** | Assistants grounded in your own data, n8n and event-driven workflows, document and OCR pipelines, and models fine-tuned for a specific job. |
@@ -39,7 +44,7 @@
 
 ## How we work
 
-- **One team, one contract.** ERP, AI, marketing, and finance specialists work on the same project, so nothing gets lost between vendors.
+- **One team, one point of contact.** ERP, AI, marketing, and finance specialists work on the same project, so nothing gets lost between vendors.
 - **Production, not prototypes.** We ship to real users, with the deployment, monitoring, and backups that keep it running.
 - **Systems that stay yours.** Standard stacks, self-hosted where it matters, and data you can export at any time.
 
